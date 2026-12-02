@@ -1,0 +1,5 @@
+{
+  "name": "timesheet",
+  "version": "0.1.0",
+  "description": "/timesheet: draft the daily timesheet from git, GitHub, Jira and Claude Code activity, approve it, and send it to the team sheet."
+}

@@ -1,0 +1,7 @@
+{
+  "developer": "Your Name (exactly as in the sheet's Developer column)",
+  "endpoint": "https://script.google.com/macros/s/XXXXXXXX/exec",
+  "key": "personal key from the sheet owner; keep private",
+  "github_repos": ["your-org/your-repo"],
+  "repos": ["~/code/your-repo"]
+}

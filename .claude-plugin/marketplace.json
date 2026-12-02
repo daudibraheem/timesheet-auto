@@ -1,0 +1,11 @@
+{
+  "name": "team-tools",
+  "owner": { "name": "Team" },
+  "plugins": [
+    {
+      "name": "timesheet",
+      "source": "./plugins/timesheet",
+      "description": "Draft, approve and submit the daily timesheet from Claude Code."
+    }
+  ]
+}
